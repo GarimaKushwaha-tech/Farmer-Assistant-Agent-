@@ -1,0 +1,120 @@
+{
+  "weather": {
+    "north": {
+      "winter": {
+        "temperature": "12°C",
+        "humidity": "85%",
+        "rainfall": "5 mm",
+        "forecast_en": "Dense Fog during morning, sunny days",
+        "forecast_hi": "सुबह घना कोहरा, दिन में धूप",
+        "advisory_en": "Protect potato crop from late blight. Give light irrigation to wheat. Avoid late night watering.",
+        "advisory_hi": "आलू की फसल को पछेती झुलसा से बचाएं। गेहूं की हल्की सिंचाई करें। देर रात पानी देने से बचें।"
+      },
+      "monsoon": {
+        "temperature": "28°C",
+        "humidity": "90%",
+        "rainfall": "120 mm",
+        "forecast_en": "Heavy Rainfall with thunderstorm",
+        "forecast_hi": "गरज के साथ भारी बारिश",
+        "advisory_en": "Avoid waterlogging in maize and cotton fields. Drain excess water. Delay fertilizer application.",
+        "advisory_hi": "मक्का और कपास के खेतों में जलभराव से बचें। अतिरिक्त पानी बाहर निकालें। उर्वरक का प्रयोग टालें।"
+      },
+      "summer": {
+        "temperature": "40°C",
+        "humidity": "35%",
+        "rainfall": "0 mm",
+        "forecast_en": "Heatwave (Loo) during daytime, dry weather",
+        "forecast_hi": "दिन में लू, शुष्क मौसम",
+        "advisory_en": "Irrigate crop in early morning or late evening. Mulch the soil to conserve moisture.",
+        "advisory_hi": "सुबह जल्दी या देर शाम को सिंचाई करें। नमी संरक्षण के लिए खेत में मल्चिंग करें।"
+      }
+    },
+    "south": {
+      "winter": {
+        "temperature": "24°C",
+        "humidity": "70%",
+        "rainfall": "10 mm",
+        "forecast_en": "Clear skies, mild temperature",
+        "forecast_hi": "साफ आसमान, सामान्य तापमान",
+        "advisory_en": "Favorable for paddy transplanting. Maintain 2-3 cm water level.",
+        "advisory_hi": "धान की रोपाई के लिए अनुकूल। 2-3 सेमी जल स्तर बनाए रखें।"
+      },
+      "monsoon": {
+        "temperature": "27°C",
+        "humidity": "88%",
+        "rainfall": "180 mm",
+        "forecast_en": "Continuous moderate to heavy rain",
+        "forecast_hi": "लगातार मध्यम से भारी बारिश",
+        "advisory_en": "Clear the drainage channels. Do not spray chemicals. Watch out for root rot in vegetables.",
+        "advisory_hi": "निकासी नालियों को साफ करें। रसायनों का छिड़काव न करें। सब्जियों में जड़ सड़न रोग पर नजर रखें।"
+      },
+      "summer": {
+        "temperature": "35°C",
+        "humidity": "60%",
+        "rainfall": "15 mm",
+        "forecast_en": "Partly cloudy with light showers",
+        "forecast_hi": "आंशिक रूप से बादल छाए रहेंगे और हल्की बौछारें पड़ेंगी",
+        "advisory_en": "Sow short duration pulses. Provide light irrigation to standing crops.",
+        "advisory_hi": "कम अवधि वाली दालों की बुवाई करें। खड़ी फसलों में हल्की सिंचाई करें।"
+      }
+    },
+    "east": {
+      "winter": {
+        "temperature": "16°C",
+        "humidity": "80%",
+        "rainfall": "2 mm",
+        "forecast_en": "Mild fog, cool breeze",
+        "forecast_hi": "हल्का कोहरा, ठंडी हवा",
+        "advisory_en": "Harvest early season paddy. Sow mustard and pulses.",
+        "advisory_hi": "अगेती धान की कटाई करें। सरसों और दालों की बुवाई करें।"
+      },
+      "monsoon": {
+        "temperature": "29°C",
+        "humidity": "92%",
+        "rainfall": "200 mm",
+        "forecast_en": "Heavy monsoon rain",
+        "forecast_hi": "भारी मानसूनी बारिश",
+        "advisory_en": "Check for flood-like conditions in low-lying paddy fields. Keep drainage active.",
+        "advisory_hi": "निचले धान के खेतों में बाढ़ जैसी स्थिति की जांच करें। जल निकासी को सक्रिय रखें।"
+      },
+      "summer": {
+        "temperature": "38°C",
+        "humidity": "75%",
+        "rainfall": "40 mm",
+        "forecast_en": "Humid weather, evening thunderstorms (Nor'westers)",
+        "forecast_hi": "उमस भरा मौसम, शाम को तेज आंधी और बारिश",
+        "advisory_en": "Protect nursery seedlings from strong winds. Clean up crop residue.",
+        "advisory_hi": "तेज हवाओं से नर्सरी के पौधों को बचाएं। फसल के अवशेषों को साफ करें।"
+      }
+    },
+    "west": {
+      "winter": {
+        "temperature": "18°C",
+        "humidity": "50%",
+        "rainfall": "0 mm",
+        "forecast_en": "Dry and cool days",
+        "forecast_hi": "शुष्क और ठंडे दिन",
+        "advisory_en": "Irrigate wheat and gram. Check for aphid infestation in mustard.",
+        "advisory_hi": "गेहूं और चने की सिंचाई करें। सरसों में चेपा (aphid) के प्रकोप की जांच करें।"
+      },
+      "monsoon": {
+        "temperature": "26°C",
+        "humidity": "85%",
+        "rainfall": "90 mm",
+        "forecast_en": "Scattered rain showers",
+        "forecast_hi": "छिटपुट बारिश की बौछारें",
+        "advisory_en": "Good time for sowing groundnut and soybean. Avoid water accumulation.",
+        "advisory_hi": "मूंगफली और सोयाबीन की बुवाई के लिए अच्छा समय। पानी जमा न होने दें।"
+      },
+      "summer": {
+        "temperature": "42°C",
+        "humidity": "25%",
+        "rainfall": "0 mm",
+        "forecast_en": "Dry and extremely hot climate",
+        "forecast_hi": "शुष्क और अत्यधिक गर्म जलवायु",
+        "advisory_en": "Adopt drip irrigation to save water. Protect livestock from heat stress.",
+        "advisory_hi": "पानी बचाने के लिए ड्रिप सिंचाई अपनाएं। पशुओं को अत्यधिक गर्मी से बचाएं।"
+      }
+    }
+  }
+}

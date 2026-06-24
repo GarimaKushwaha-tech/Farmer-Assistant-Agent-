@@ -1,0 +1,88 @@
+{
+  "diseases": [
+    {
+      "crop": "wheat",
+      "disease_en": "Yellow Rust",
+      "disease_hi": "पीला रतुआ",
+      "symptoms_keywords": ["yellow stripes", "yellow spots", "yellow powder", "pila", "peela", "stripes"],
+      "symptoms_en": "Yellow pustules forming parallel stripes on leaves, yellow powdery residue when touched.",
+      "symptoms_hi": "पत्तियों पर पीले रंग के धब्बे या समानांतर धारियां बनना, छूने पर पीला पाउडर हाथ में लगना।",
+      "treatment_en": "Spray Propiconazole 25% EC @ 1 ml/litre of water or apply Neem Oil (1500 ppm) @ 5 ml/litre for organic treatment.",
+      "treatment_hi": "प्रोपीकोनाजोल 25% EC @ 1 मिली/लीटर पानी में मिलाकर छिड़काव करें या जैविक उपचार के लिए नीम का तेल (1500 ppm) @ 5 मिली/लीटर डालें।",
+      "prevention_en": "Sow rust-resistant varieties (e.g., HD 2967, HD 3086) and avoid late sowing.",
+      "prevention_hi": "रतुआ-प्रतिरोधी किस्मों (जैसे HD 2967, HD 3086) की बुवाई करें और देर से बुवाई करने से बचें।"
+    },
+    {
+      "crop": "wheat",
+      "disease_en": "Loose Smut",
+      "disease_hi": "कंगियारी (लूज स्मट)",
+      "symptoms_keywords": ["black powder", "black head", "burnt head", "kaala powder", "kala"],
+      "symptoms_en": "Wheat heads turn into a black, powdery mass of spores instead of normal grains.",
+      "symptoms_hi": "गेहूं की बालियां सामान्य दानों के स्थान पर काले, पाउडर जैसे बीजाणुओं के द्रव्यमान में बदल जाती हैं।",
+      "treatment_en": "For infected standing crop, remove and destroy infected heads in bags. No chemical spray works at this stage.",
+      "treatment_hi": "संक्रमित खड़ी फसल के लिए, संक्रमित बालियों को थैले में बंद करके हटा दें और नष्ट कर दें। इस चरण में कोई रासायनिक छिड़काव काम नहीं करता।",
+      "prevention_en": "Treat seeds with Carboxin (Vitavax) @ 2.5 g/kg seed before sowing. Practice solar seed treatment in summer.",
+      "prevention_hi": "बुवाई से पहले बीजों को कार्बोक्सिन (विटावैक्स) @ 2.5 ग्राम/किग्रा बीज की दर से उपचारित करें। गर्मियों में सौर बीज उपचार अपनाएं।"
+    },
+    {
+      "crop": "rice",
+      "disease_en": "Rice Blast",
+      "disease_hi": "झोंका रोग (ब्लास्ट)",
+      "symptoms_keywords": ["spindle spots", "diamond spots", "neck rot", "dhakka", "blast"],
+      "symptoms_en": "Spindle-shaped or diamond-shaped spots on leaves with grey centers and brown borders. Neck rot causes collapsing of panicles.",
+      "symptoms_hi": "पत्तियों पर धुरी (spindle) के आकार के धब्बे जिसके बीच में धूसर (grey) रंग और किनारे भूरे होते हैं। गर्दन का सड़ना बालियों को गिरा देता है।",
+      "treatment_en": "Spray Tricyclazole 75 WP @ 0.6 g/litre or Kasugamycin @ 2 ml/litre.",
+      "treatment_hi": "ट्राइसाइक्लाजोल 75 WP @ 0.6 ग्राम/लीटर या कासुगामाइसिन @ 2 मिली/लीटर की दर से छिड़काव करें।",
+      "prevention_en": "Avoid excessive Nitrogen fertilizer. Maintain proper plant spacing. Destroy weed hosts around fields.",
+      "prevention_hi": "अत्यधिक नाइट्रोजन उर्वरक से बचें। पौधों के बीच उचित दूरी बनाए रखें। खेत के आस-पास की खरपतवार को नष्ट करें।"
+    },
+    {
+      "crop": "rice",
+      "disease_en": "Khaira Disease",
+      "disease_hi": "खैरा रोग",
+      "symptoms_keywords": ["bronze leaves", "brown patches", "zinc deficiency", "rusty leaves", "khaira"],
+      "symptoms_en": "Rusty brown or bronze patches on leaves, stunted growth of plants, leaves dry up.",
+      "symptoms_hi": "पत्तियों पर जंग जैसे भूरे या तांबे (bronze) के रंग के धब्बे बनना, पौधों का विकास रुकना, पत्तियां सूख जाना।",
+      "treatment_en": "Spray Zinc Sulfate @ 5 kg mixed with 2.5 kg Slaked Lime in 500 litres of water per hectare.",
+      "treatment_hi": "5 किग्रा जिंक सल्फेट और 2.5 किग्रा बुझा हुआ चूना मिलाकर 500 लीटर पानी में घोलकर प्रति हेक्टेयर छिड़काव करें।",
+      "prevention_en": "Apply Zinc Sulfate @ 25 kg/ha in soil during field preparation before transplanting.",
+      "prevention_hi": "रोपाई से पहले खेत की तैयारी के दौरान मिट्टी में जिंक सल्फेट @ 25 किग्रा/हेक्टेयर डालें।"
+    },
+    {
+      "crop": "potato",
+      "disease_en": "Late Blight",
+      "disease_hi": "पछेती झुलसा",
+      "symptoms_keywords": ["brown water spots", "white mold under leaf", "rotting tubers", "jhulsa", "late blight"],
+      "symptoms_en": "Water-soaked dark brown spots on leaves, expanding rapidly. White cottony growth appears underneath leaves in humid weather.",
+      "symptoms_hi": "पत्तियों पर पानी से भीगे हुए गहरे भूरे रंग के धब्बे जो तेजी से फैलते हैं। नम मौसम में पत्तियों के नीचे सफेद रूई जैसा विकास दिखाई देता है।",
+      "treatment_en": "Spray Mancozeb @ 2 g/litre as preventive, or Metalaxyl + Mancozeb (Ridomil Gold) @ 2.5 g/litre if disease is visible.",
+      "treatment_hi": "बचाव के लिए मैंकोजेब @ 2 ग्राम/लीटर या रोग दिखने पर मेटालैक्सिल + मैंकोजेब (रिडोमिल गोल्ड) @ 2.5 ग्राम/लीटर का छिड़काव करें।",
+      "prevention_en": "Use certified disease-free seed tubers. Keep soil well-drained. Avoid overhead sprinkler irrigation.",
+      "prevention_hi": "प्रमाणित रोगमुक्त बीज कंदों का प्रयोग करें। मिट्टी में जल निकासी अच्छी रखें। ओवरहेड स्प्रिंकलर सिंचाई से बचें।"
+    },
+    {
+      "crop": "mustard",
+      "disease_en": "White Rust",
+      "disease_hi": "सफेद गेरूई",
+      "symptoms_keywords": ["white pustules", "white spots", "deformed flower", "safed rust", "mustard rust"],
+      "symptoms_en": "White or creamy pustules on the lower side of leaves. Hypertrophy (deformation) of floral parts.",
+      "symptoms_hi": "पत्तियों की निचली सतह पर सफेद या मलाईदार छाले (pustules) बनना। फूलों के हिस्सों का विकृत होना।",
+      "treatment_en": "Spray Metalaxyl 35 WS @ 2 g/litre of water or Mancozeb @ 2.5 g/litre.",
+      "treatment_hi": "मेटालैक्सिल 35 WS @ 2 ग्राम/लीटर पानी या मैंकोजेब @ 2.5 ग्राम/लीटर की दर से छिड़काव करें।",
+      "prevention_en": "Clean and burn debris of previous crops. Rotate crops with non-cruciferous plants. Plant early in October.",
+      "prevention_hi": "पिछली फसलों के अवशेषों को साफ करें और जलाएं। गैर-क्रूसीफेरस पौधों के साथ फसल चक्र अपनाएं। अक्टूबर की शुरुआत में बुवाई करें।"
+    },
+    {
+      "crop": "cotton",
+      "disease_en": "Cotton Leaf Curl",
+      "disease_hi": "कपास का पत्ता मरोड़ रोग",
+      "symptoms_keywords": ["curled leaf", "thick vein", "leaf cup", "patta marod", "whitefly"],
+      "symptoms_en": "Upward or downward curling of leaves, thickening of veins, leaf-like enations on undersides.",
+      "symptoms_hi": "पत्तियों का ऊपर या नीचे की ओर मुड़ना (मरोड़ना), शिराओं का मोटा होना, पत्ती जैसी वृद्धि होना।",
+      "treatment_en": "No chemical treatment cures the virus. Control the insect vector (Whitefly) using Neem Seed Kernel Extract (5%) or spray Imidacloprid @ 0.5 ml/litre.",
+      "treatment_hi": "वायरस का कोई सीधा रासायनिक उपचार नहीं है। नीम बीज गिरी अर्क (5%) का उपयोग करके या इमिडाक्लोप्रिड @ 0.5 मिली/लीटर का छिड़काव करके वाहक कीट (सफेद मक्खी) को नियंत्रित करें।",
+      "prevention_en": "Grow resistant hybrids. Keep fields free of weeds which act as reservoir hosts.",
+      "prevention_hi": "प्रतिरोधी संकर किस्में उगाएं। खेतों को खरपतवारों से मुक्त रखें जो वायरस के आश्रयदाता बनते हैं।"
+    }
+  ]
+}

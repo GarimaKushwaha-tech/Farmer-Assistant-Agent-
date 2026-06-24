@@ -1,0 +1,17 @@
+State,District,Mandi,Crop,Price_Per_Q,Weekly_Trend,Volume
+Punjab,Ludhiana,Ludhiana Central,Wheat,2400,Up,High
+Punjab,Ludhiana,Ludhiana Central,Paddy,2200,Stable,High
+Haryana,Karnal,Karnal Mandi,Wheat,2425,Up,High
+Haryana,Karnal,Karnal Mandi,Mustard,5450,Down,Medium
+Uttar Pradesh,Hapur,Hapur Mandi,Wheat,2350,Up,Medium
+Uttar Pradesh,Hapur,Hapur Mandi,Potato,1400,Stable,High
+Rajasthan,Sri Ganganagar,Sri Ganganagar Mandi,Mustard,5600,Stable,High
+Rajasthan,Sri Ganganagar,Sri Ganganagar Mandi,Wheat,2380,Up,Medium
+Madhya Pradesh,Indore,Indore Mandi,Maize,2100,Up,Medium
+Madhya Pradesh,Indore,Indore Mandi,Wheat,2320,Stable,High
+Maharashtra,Nagpur,Nagpur Mandi,Cotton,7100,Up,High
+Maharashtra,Nagpur,Nagpur Mandi,Maize,2050,Stable,Medium
+Uttar Pradesh,Agra,Agra Mandi,Potato,1350,Down,Medium
+Rajasthan,Jaipur,Jaipur Mandi,Mustard,5500,Up,High
+Gujarat,Rajkot,Rajkot Mandi,Cotton,7250,Up,High
+Bihar,Patna,Patna Mandi,Paddy,2150,Stable,Medium
