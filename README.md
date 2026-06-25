@@ -68,7 +68,7 @@ The project follows a **Multi-Agent AI Architecture** inspired by Google ADK pri
                           ▼
                   Final AI Response
 ```
-
+<img width="1667" height="822" alt="Image" src="https://github.com/user-attachments/assets/506033c4-dbcd-4491-a321-1109ec237e9a" />
 ---
 
 # 🤖 Agent Responsibilities
